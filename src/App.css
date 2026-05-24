@@ -1,38 +1,52 @@
-.App {
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f7f7f7;
+  margin: 0;
+  padding: 0;
+}
+
+.auth-container, .dashboard-container, .admin-panel {
+  background: #fff;
+  max-width: 400px;
+  margin: 40px auto;
+  padding: 2em;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.auth-container input, .admin-panel input, .admin-panel textarea {
+  width: 100%;
+  margin-bottom: 1em;
+  padding: 0.5em;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.auth-container button, .admin-panel button, nav button {
+  background: #1976d2;
+  color: #fff;
+  border: none;
+  padding: 0.5em 1.5em;
+  border-radius: 4px;
+  cursor: pointer;
+  margin-right: 0.5em;
+}
+
+.auth-container button:hover, .admin-panel button:hover, nav button:hover {
+  background: #1565c0;
+}
+
+.error {
+  color: #d32f2f;
+  margin: 1em 0;
+}
+.success {
+  color: #388e3c;
+  margin: 1em 0;
+}
+
+nav {
   text-align: center;
-}
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
-}
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
-}
-
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
-}
-
-.App-link {
-  color: #61dafb;
-}
-
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+  margin: 1em 0;
 }
